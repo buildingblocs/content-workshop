@@ -1,0 +1,36 @@
+{{ with resources.Get "archive.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
+<script>
+  (() => {
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    const key = 'buildingblocs-theme';
+    let preference;
+    try {
+      preference = localStorage.getItem(key);
+    } catch {}
+    let toggle;
+    const applyTheme = () => {
+      const dark = preference === 'dark' || (preference !== 'light' && system.matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      toggle?.setAttribute('aria-pressed', String(dark));
+    };
+
+    applyTheme();
+    system.addEventListener('change', applyTheme);
+    document.addEventListener('DOMContentLoaded', () => {
+      toggle = document.querySelector('.workshop-theme-toggle');
+      if (!toggle) return;
+      applyTheme();
+      toggle.hidden = false;
+      toggle.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem(key, preference);
+        } catch {}
+        applyTheme();
+      });
+    });
+  })();
+</script>
+{{ if eq .Layout "workshop-resource-compat" }}<meta name="robots" content="noindex">{{ end }}

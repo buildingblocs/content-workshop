@@ -1,17 +1,14 @@
 baseURL = 'https://content.buildingblocs.sg/'
-locale = 'en-us'
-title = 'Workshop Content'
+locale = 'en-SG'
+title = 'BuildingBloCS Workshop Library'
 
 theme = 'hugo-book'
 
 [markup.goldmark.renderer]
   unsafe = true
 
-[menu]
-  [[menu.home]]
-    name = "Documentation"
-    pageRef = "/docs/content/resources/"
-    weight = 2
+[params]
+  BookTheme = 'auto'
 
 [caches]
   [caches.images]

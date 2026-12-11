@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <title>Page moved</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="robots" content="noindex">
+  <script>
+    const destination = new URL(document.querySelector('link[rel="canonical"]').href);
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ .Permalink }}"></noscript>
+</head>
+<body>
+  <p><a href="{{ .Permalink }}">Continue to the new page</a></p>
+</body>
+</html>

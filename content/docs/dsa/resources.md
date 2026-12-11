@@ -4,9 +4,11 @@ Title: Resources
 
 # Resources for Data Structures and Algorithms
 
+[June Jam 2026 workshop archive](/docs/archive/years/2026/june-jam/data-structures-and-algorithms/)
+
 ## Slides
 ![][image1]
-[Click to access the slides](https://docs.google.com/presentation/d/1-8a0QhAbWImAgD1OWkXLvEYpQ24MlArwVWISZYj6tCI/edit?usp=sharing)
+[Click to access the slides](https://docs.google.com/presentation/d/1-8a0QhAbWImAgD1OWkXLvEYpQ24MlArwVWISZYj6tCI/view?usp=sharing)
 
 ## Practices
 [Click to access Practices on Google Colab](https://colab.research.google.com/drive/1nQGYpST5SytAXCmHrPhdwGrN7qOrXzum?usp=sharing)

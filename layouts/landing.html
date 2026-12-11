@@ -1,0 +1,34 @@
+{{ define "menu-container" }}<!-- -->{{ end }}
+{{ define "toc-container" }}<!-- -->{{ end }}
+{{ define "footer" }}<!-- -->{{ end }}
+{{ define "header" }}<!-- -->{{ end }}
+
+{{ define "main" }}
+<div class="archive-intro">
+  {{ .Content }}
+  {{ partial "docs/search" . }}
+</div>
+
+<section class="archive-years" aria-labelledby="years">
+  <h2 id="years">Browse by year</h2>
+  <ul>
+    {{ range (.GetPage "/docs/archive/years").Sections.ByWeight }}
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+    {{ end }}
+  </ul>
+  <p class="archive-timeline-link"><a href="{{ (.GetPage "/docs/archive/years").RelPermalink }}">View the event timeline <span aria-hidden="true">→</span></a></p>
+</section>
+
+<section class="archive-feature" aria-labelledby="december-title">
+  <div>
+    <h2 id="december-title">December Conference 2026</h2>
+    <a class="archive-button" href="{{ (.GetPage "/docs/december-conference/resources").RelPermalink }}">Workshops by day <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="archive-mascots" aria-hidden="true">
+    <img src="{{ "archive/mascot-light.webp" | relURL }}" width="561" height="720" alt="">
+    <img src="{{ "archive/mascot-dark.webp" | relURL }}" width="579" height="720" alt="">
+  </div>
+</section>
+
+<p class="archive-june-link"><a href="{{ (.GetPage "/docs/content/resources").RelPermalink }}">June Jam 2026 workshop guides <span aria-hidden="true">→</span></a></p>
+{{ end }}

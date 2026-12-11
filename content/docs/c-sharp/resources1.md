@@ -5,9 +5,11 @@ weight: 1
 
 # C\# for Game Development Resources [Part 1]
 
+[June Jam 2026 workshop archive](/docs/archive/years/2026/june-jam/c-sharp-for-game-development/)
+
 ## Slides
 ![][image1]
-[Click to access the slides](https://docs.google.com/presentation/d/1Uf2tfSR8npEPv6lodRvUFu5YDDTpX66uyLO2N0qOQtg/edit?usp=sharing)
+[Click to access the slides](https://docs.google.com/presentation/d/1Uf2tfSR8npEPv6lodRvUFu5YDDTpX66uyLO2N0qOQtg/view?usp=sharing)
 
 ## Exercise 1
 [Click to download Exercise1.cs](https://drive.google.com/file/d/1yy5Z10zteWA3GcqBihENtKcULLbkt7Cr/view?usp=sharing)

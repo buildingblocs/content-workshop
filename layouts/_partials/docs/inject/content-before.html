@@ -1,9 +1,27 @@
-<nav class="workshop-nav" aria-label="Workshop library">
-  <a class="workshop-brand" href="{{ .Site.Home.RelPermalink }}" {{ if .IsHome }}aria-current="page"{{ end }}>
-    <img src="{{ "archive/buildingblocs.svg" | relURL }}" width="28" height="28" alt="">
-    <span>BuildingBloCS</span>
-  </a>
-  <a class="workshop-return" href="https://buildingblocs.sg/content/">
-    <span aria-hidden="true">←</span> Back to BuildingBloCS
-  </a>
-</nav>
+<header class="workshop-header">
+  <nav class="workshop-nav" aria-label="Workshop library">
+    {{ if not .IsHome }}
+    <label for="menu-control" class="workshop-icon workshop-mobile-control">
+      <img src="{{ partial "docs/icon" "menu" }}" class="book-icon" alt="Workshop menu">
+    </label>
+    {{ end }}
+    <a class="workshop-brand" href="{{ .Site.Home.RelPermalink }}" {{ if .IsHome }}aria-current="page"{{ end }}>
+      <img src="{{ "archive/buildingblocs.svg" | relURL }}" width="28" height="28" alt="">
+      <span>BuildingBloCS</span>
+    </a>
+    <div class="workshop-actions">
+      <a class="workshop-return" href="https://buildingblocs.sg/">
+        <span aria-hidden="true">←</span> Back to BuildingBloCS
+      </a>
+      <button class="workshop-icon workshop-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+        <span aria-hidden="true" class="workshop-theme-moon">☾</span>
+        <span aria-hidden="true" class="workshop-theme-sun">☼</span>
+      </button>
+      {{ if and (not .IsHome) (partial "docs/toc-show" .) (in (string .TableOfContents) "<a ") }}
+      <label for="toc-control" class="workshop-icon workshop-mobile-control">
+        <img src="{{ partial "docs/icon" "toc" }}" class="book-icon" alt="Table of contents">
+      </label>
+      {{ end }}
+    </div>
+  </nav>
+</header>

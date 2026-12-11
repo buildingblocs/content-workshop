@@ -1,0 +1,11 @@
+{{ define "main" }}
+<script>
+  const destination = new URL({{ .Parent.Permalink }});
+  destination.search = location.search;
+  destination.hash = location.hash;
+  location.replace(destination.href);
+</script>
+<article class="markdown book-article">
+  {{ .Parent.Content }}
+</article>
+{{ end }}

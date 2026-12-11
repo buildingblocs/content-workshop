@@ -1,0 +1,314 @@
+{
+  "2021/fossasia/introduction-to-mongodb-with-python-flask-fossasia": [
+    {
+      "title": "Introduction to MongoDB with Python Flask (FOSSASIA)",
+      "filename": "introduction-to-mongodb-with-python-flask-fossasia-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/june-conference/dino-ai": [
+    {
+      "title": "DinoAI workshop",
+      "filename": "dinoai-workshop.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/june-conference/face-recognition": [
+    {
+      "title": "Introduction to Face Recognition",
+      "filename": "intro-to-face-recognition-preview.pdf",
+      "format": "PDF"
+    },
+    {
+      "title": "Introduction to OpenCV and Text-to-Speech",
+      "filename": "face-recognition-introduction-to-opencv-and-text-to-speech-tts-preview.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/workshop-series/basic-reconnaissance-in-cyberspace": [
+    {
+      "title": "Basic Reconnaissance in Cyberspace",
+      "filename": "basic-reconnaissance-preview.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/workshop-series/creating-your-own-google-chrome-extensions": [
+    {
+      "title": "Creating Google Chrome Extensions",
+      "filename": "chrome-extensions-chrome-extension.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/workshop-series/introduction-to-android-studio": [
+    {
+      "title": "Android Studio workshop with hands-on exercises",
+      "filename": "introduction-to-android-studio-preview.pdf",
+      "format": "PDF"
+    },
+    {
+      "title": "Android Studio workshop walkthrough",
+      "filename": "introduction-to-android-studio-4c8821d1-preview.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/workshop-series/introduction-to-c-sharp": [
+    {
+      "title": "Introduction to C#",
+      "filename": "introduction-to-c-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2021/workshop-series/introduction-to-unity-2d-game-development": [
+    {
+      "title": "Introduction to Unity 2D Game Development",
+      "filename": "unity-2d-unity-workshop-final.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2022/march-conference/computational-thinking-with-python": [
+    {
+      "title": "Computational Thinking with Python",
+      "filename": "computational-thinking-with-python-copy-of-final-buildingblocs.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2022/march-conference/introduction-to-sql-and-databases": [
+    {
+      "title": "Introduction to SQL and Databases",
+      "filename": "introduction-to-sql-and-databases-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2023/june-conference/event-recordings-and-materials": [
+    {
+      "title": "June Conference 2023 Day 3 slides",
+      "filename": "buildingblocs-2023-day-3-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2023/june-post-conference-workshops/databasics-introduction-to-databases": [
+    {
+      "title": "DatabAsiCS: Introduction to Databases",
+      "filename": "databasics-intro-to-databases-bbcs-2023.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2023/march-conference/introduction-to-data-analytics": [
+    {
+      "title": "Introduction to Data Analytics",
+      "filename": "introduction-to-data-analytics-bbcs-march-intro-to-data-analytics-workshop-preview.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2024/december-conference/html-and-css": [
+    {
+      "title": "HTML & CSS workshop slides",
+      "filename": "html-css-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2024/december-conference/javascript": [
+    {
+      "title": "JavaScript workshop slides",
+      "filename": "javascript-workshop-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2024/december-conference/react-and-next-js": [
+    {
+      "title": "React and Next.js workshop slides",
+      "filename": "2024-workshops-react-next-js-workshop-preview.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2024/december-conference/ui-ux-with-figma": [
+    {
+      "title": "Introduction to UI/UX with Figma",
+      "filename": "dec-24-introduction-to-ui-ux-and-figma.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/git-and-github": [
+    {
+      "title": "Git and GitHub workshop slides",
+      "filename": "git-github-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/html-and-css": [
+    {
+      "title": "HTML & CSS workshop slides",
+      "filename": "html-css-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/javascript-for-web-dev": [
+    {
+      "title": "JavaScript for Web Development",
+      "filename": "javascript-for-web-dev-slides.pdf",
+      "format": "PDF"
+    },
+    {
+      "title": "JavaScript for Web Development supplementary slides",
+      "filename": "javascript-for-web-dev-additional-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/sql-databases": [
+    {
+      "title": "SQL Databases workshop slides",
+      "filename": "sql-databases-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/tailwind-css": [
+    {
+      "title": "Tailwind CSS workshop slides",
+      "filename": "tailwind-css-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/december-conference/ui-ux-with-figma": [
+    {
+      "title": "UI/UX with Figma workshop slides",
+      "filename": "ui-ux-with-figma-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/june-conference/hackathon": [
+    {
+      "title": "June Hackathon 2025 briefing slides",
+      "filename": "2025-hackathon-june-briefing-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/june-conference/introduction-to-deep-learning": [
+    {
+      "title": "Introduction to Deep Learning",
+      "filename": "introduction-to-deep-learning-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/march-conference/data-manipulation-with-numpy-and-pandas": [
+    {
+      "title": "Data Manipulation with NumPy",
+      "filename": "data-manipulation-with-numpy-and-pandas-numpy-slides.pdf",
+      "format": "PDF"
+    },
+    {
+      "title": "Data Manipulation with pandas",
+      "filename": "data-manipulation-with-numpy-and-pandas-pandas-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/march-conference/data-structures-and-algorithms": [
+    {
+      "title": "Data Structures and Algorithms",
+      "filename": "data-structures-and-algorithms-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2025/march-conference/data-visualisation-with-seaborn-and-matplotlib": [
+    {
+      "title": "Data Visualisation with Seaborn and Matplotlib",
+      "filename": "data-visualisation-with-seaborn-and-matplotlib-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/december-conference/data-manipulation-with-pandas": [
+    {
+      "title": "Data Manipulation with pandas",
+      "filename": "pandas-workshop-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/december-conference/data-transformation-with-numpy": [
+    {
+      "title": "Data Transformation with NumPy",
+      "filename": "numpy-workshop-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/december-conference/frontend-development-with-streamlit": [
+    {
+      "title": "Frontend Development with Streamlit",
+      "filename": "streamlit-workshop-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/december-conference/python-basics-for-data-analysis": [
+    {
+      "title": "Python Basics for Data Analysis",
+      "filename": "python-workshop-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/blender": [
+    {
+      "title": "Blender workshop slides",
+      "filename": "blender-participants-copy.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/c-sharp-for-game-development": [
+    {
+      "title": "C# for Game Development Part 1",
+      "filename": "c-for-game-development-part-1-slides.pdf",
+      "format": "PDF"
+    },
+    {
+      "title": "C# for Game Development Part 2",
+      "filename": "c-for-game-development-part-2-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/data-structures-and-algorithms": [
+    {
+      "title": "Data Structures and Algorithms",
+      "filename": "data-structures-and-algorithms-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/electronic-music-composition": [
+    {
+      "title": "Electronic Music Composition",
+      "filename": "electronic-music-composition-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/game-design": [
+    {
+      "title": "Game Design",
+      "filename": "game-design-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/object-oriented-python": [
+    {
+      "title": "Object-Oriented Python",
+      "filename": "object-oriented-python-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/pygame": [
+    {
+      "title": "Pygame workshop slides",
+      "filename": "pygame-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/python-basics": [
+    {
+      "title": "Python Basics",
+      "filename": "python-basics-slides.pdf",
+      "format": "PDF"
+    }
+  ],
+  "2026/june-jam/unity": [
+    {
+      "title": "Unity workshop slides",
+      "filename": "unity-slides.pdf",
+      "format": "PDF"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article class="markdown book-article">
+  {{ .Content }}
+  {{ with .RegularPages.ByWeight }}
+  <h2 id="workshops">Workshops</h2>
+  <ul>
+    {{ range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

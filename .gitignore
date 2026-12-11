@@ -67,3 +67,7 @@ bower_components
 # AWS stuff for publishing static files
 .aws-credentials.json
 .awspublish*
+
+# Local Drive archive. Publish selected files deliberately.
+static/workshop-downloads/
+data/local_workshops.json

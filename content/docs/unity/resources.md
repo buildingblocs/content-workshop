@@ -5,9 +5,11 @@ weight: 1
 
 # Resources for Unity
 
+[June Jam 2026 workshop archive](/docs/archive/years/2026/june-jam/unity/)
+
 ## Slides
 ![][image1]
-[Click to access the slides](https://docs.google.com/presentation/d/1ZetDkMdXd_q1Vh2Jq7KiTJjZid7FWav7IDI5hKmcTGE/edit?usp=sharing)
+[Click to access the slides](https://docs.google.com/presentation/d/1ZetDkMdXd_q1Vh2Jq7KiTJjZid7FWav7IDI5hKmcTGE/view?usp=sharing)
 
 ## Demo Project
 [Click to download the Unity Project](https://drive.google.com/file/d/1qgD4H0YoYlQsFxuT5brFsBtthukVuVxf/view?usp=sharing)

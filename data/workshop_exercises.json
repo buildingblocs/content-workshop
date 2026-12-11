@@ -1,0 +1,73 @@
+{
+  "2026/december-conference/python-basics-for-data-analysis": {
+    "code": [
+      {
+        "title": "Python participant notebook",
+        "filename": "python-participant.ipynb",
+        "format": "IPYNB"
+      }
+    ]
+  },
+  "2026/december-conference/data-transformation-with-numpy": {
+    "code": [
+      {
+        "title": "NumPy student workbook",
+        "filename": "numpy-student.ipynb",
+        "format": "IPYNB"
+      },
+      {
+        "title": "NumPy Smart City Challenge",
+        "filename": "numpy-smart-city-challenge-student.ipynb",
+        "format": "IPYNB"
+      }
+    ]
+  },
+  "2026/december-conference/data-manipulation-with-pandas": {
+    "code": [
+      {
+        "title": "Pandas student notebook",
+        "filename": "pandas-student.ipynb",
+        "format": "IPYNB"
+      }
+    ],
+    "datasets": [
+      {
+        "title": "Graduate Employment Survey",
+        "filename": "GraduateEmploymentSurveyNTUNUSSITSMUSUSSSUTD.csv",
+        "format": "CSV"
+      }
+    ]
+  },
+  "2026/december-conference/visualising-data-with-matplotlib-and-seaborn": {
+    "code": [
+      {
+        "title": "Seaborn student notebook",
+        "filename": "seaborn-student.ipynb",
+        "format": "IPYNB"
+      }
+    ],
+    "datasets": [
+      {
+        "title": "Pokémon statistics",
+        "filename": "pokemon.csv",
+        "format": "CSV"
+      }
+    ]
+  },
+  "2026/december-conference/frontend-development-with-streamlit": {
+    "code": [
+      {
+        "title": "Streamlit workshop notebook",
+        "filename": "streamlitdecconf.ipynb",
+        "format": "IPYNB"
+      }
+    ],
+    "datasets": [
+      {
+        "title": "HDB resale flat prices, 2015–2016",
+        "filename": "ResaleFlatPricesBasedonRegistrationDateFromJan2015toDec2016.csv",
+        "format": "CSV"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{{- $path := .Page.Params.archivepath -}}
+{{- $downloadDir := path.Join "workshop-downloads" $path -}}
+{{- $publishedSlides := index (hugo.Data.workshop_slides | default dict) $path | default slice -}}
+{{- $exercises := index (hugo.Data.workshop_exercises | default dict) $path | default dict -}}
+{{- $sizes := dict -}}
+{{- $staticDir := path.Join "static" $downloadDir -}}
+{{- if os.FileExists $staticDir -}}
+  {{- range os.ReadDir $staticDir -}}
+    {{- $sizes = merge $sizes (dict .Name .Size) -}}
+  {{- end -}}
+{{- end -}}
+{{- range $section := slice "code" "datasets" "slides" "handouts" "video" -}}
+  {{- $files := index $exercises $section | default slice -}}
+  {{- if eq $section "slides" -}}
+    {{- $files = $publishedSlides -}}
+  {{- end -}}
+  {{- $links := index $.Page.Params $section -}}
+  {{- if or $files $links }}
+    <h2 id="{{ $section }}">{{ if and (eq $section "code") (index $exercises "code") }}Notebooks{{ else }}{{ $section | humanize }}{{ end }}</h2>
+    <ul{{ if eq $section "video" }} class="workshop-videos" role="list"{{ end }}>
+      {{- range $files }}
+        {{- $download := path.Join $downloadDir .filename | relURL }}
+        {{- $fileTitle := .title }}
+        {{- $preview := .preview }}
+        {{- if eq .format "PDF" }}{{ $preview = .filename }}{{ end }}
+        <li>
+          <a href="{{ $download }}" download>{{ .title }} ({{ .format }}{{ with index $sizes .filename }}, {{ if ge . 1048576 }}{{ printf "%.1f MB" (div (float .) 1048576.0) }}{{ else }}{{ printf "%.0f KB" (div (float .) 1024.0) }}{{ end }}{{ end }})</a>
+          {{- with $preview }}
+            {{- $pdf := path.Join $downloadDir . | relURL }}
+            <a class="workshop-open-pdf" href="{{ $pdf }}" aria-label="Open PDF for {{ $fileTitle }}">Open PDF</a>
+            <details class="workshop-pdf">
+              <summary aria-label="Preview PDF for {{ $fileTitle }}">Preview PDF</summary>
+              <iframe src="{{ $pdf }}" title="{{ $fileTitle }} PDF preview" loading="lazy"></iframe>
+            </details>
+          {{- end }}
+        </li>
+      {{- end }}
+      {{- range $links }}
+        <li>
+          {{- if eq $section "video" }}
+            {{- $title := printf "%s — %s" $.Page.Title .title }}
+            {{- with findRESubmatch `^https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})$` .url 1 }}
+              <iframe class="workshop-video"
+                src="https://www.youtube-nocookie.com/embed/{{ index (index . 0) 1 }}?playsinline=1"
+                title="{{ $title }}" width="640" height="360" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            {{- end }}
+          {{- end }}
+          <a href="{{ .url }}">{{ .title }}</a>
+        </li>
+      {{- end }}
+    </ul>
+  {{- end -}}
+{{- end -}}
