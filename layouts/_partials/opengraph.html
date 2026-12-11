@@ -1,8 +1,8 @@
-{{- $title := "BuildingBloCS Workshop Library" -}}
+{{- $title := .Site.Title -}}
 {{- if not .IsHome -}}
   {{- $title = printf "%s | %s" .Title $title -}}
 {{- end -}}
-{{- $description := "Find workshop guides, slides and exercises from BuildingBloCS." -}}
+{{- $description := "Find workshop guides, slides and recordings from BuildingBloCS." -}}
 {{- with .Description -}}
   {{- $description = . | plainify | htmlUnescape -}}
 {{- else -}}
@@ -11,10 +11,10 @@
   {{- end -}}
 {{- end -}}
 {{- $image := "social/workshops.jpg" | absURL -}}
-{{- $imageAlt := "BuildingBloCS Workshop Library, with students working together on laptops" -}}
+{{- $imageAlt := "BuildingBloCS Workshop Library, with students working together on a laptop" -}}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_SG">
-<meta property="og:site_name" content="BuildingBloCS Workshop Library">
+<meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">

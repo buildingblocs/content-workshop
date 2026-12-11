@@ -1,6 +1,6 @@
 ---
-title: Table of Contents
-weight: 1
+title: June Jam 2026
+bookHidden: true
 bookFlatSection: true
 bookIcon: edit
 ---

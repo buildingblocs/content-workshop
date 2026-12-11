@@ -1,9 +1,11 @@
 ---
-title: Resources
+title: June Jam 2026 Workshop Resources
 weight: 1
 ---
 
-# Workshop Resources
+# June Jam 2026 Workshop Resources {#workshop-resources}
+
+[June Jam 2026 in the archive](/docs/archive/years/2026/)
 
 ## Day 1
 ### Pygame Track

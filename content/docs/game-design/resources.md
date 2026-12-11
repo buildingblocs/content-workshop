@@ -4,9 +4,11 @@ Title: Resources
 
 # Resources for Game Design
 
+[June Jam 2026 workshop archive](/docs/archive/years/2026/june-jam/game-design/)
+
 ## Slides
 ![][image1]
-[Click to access the slides](https://docs.google.com/presentation/d/1Ti8rTGdC-4VJP6YS7wwFnB6OdRhOn7tmtNEc906PNfo/edit?usp=sharing)
+[Click to access the slides](https://docs.google.com/presentation/d/1Ti8rTGdC-4VJP6YS7wwFnB6OdRhOn7tmtNEc906PNfo/view?usp=sharing)
 
 ## Game Design Acts
 [Click here to access the Google Doc](https://docs.google.com/document/d/1gyIQuZLP_WplwqjHqa0JHV9hx327etgrhum-MngaLTA/edit?usp=sharing)

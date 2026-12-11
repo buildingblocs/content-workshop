@@ -1,43 +1,123 @@
-.workshop-nav {
+.workshop-header {
+  margin-block-end: 1.25rem;
+  border-bottom: 1px solid var(--library-line);
+}
+
+.workshop-nav,
+.workshop-actions {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 0 0.75rem;
-  padding-block: 0.25rem;
-  margin-block-end: 1.25rem;
-  border-bottom: 1px solid var(--gray-200);
+  gap: 0 0.45rem;
 }
 
-.workshop-nav a {
+.workshop-nav {
+  padding-block: .25rem;
+}
+
+.workshop-actions {
+  margin-inline-start: auto;
+}
+
+.workshop-nav a,
+.workshop-icon {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: .4rem;
   min-height: 44px;
-  color: var(--body-font-color);
-}
-
-.workshop-nav a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
 }
 
 .workshop-nav .workshop-brand {
-  color: color-mix(in srgb, #ff9900 45%, var(--body-font-color));
-  font-weight: 700;
+  flex: none;
+  color: var(--library-link);
+  font-weight: 750;
 }
 
 .workshop-brand img {
   display: block;
+  flex: none;
 }
 
-.workshop-return {
-  font-size: 0.875rem;
+.workshop-nav .workshop-return {
+  color: var(--library-link);
+  font-size: .875rem;
   text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-underline-offset: .2em;
 }
 
-// Use the shared header when the archive landing page supplies its own.
-.book-layout-landing .book-header:has(> .archive-nav) {
+.workshop-icon {
+  justify-content: center;
+  width: 44px;
+  padding: 0;
+  border: 1px solid var(--library-line);
+  border-radius: .65rem;
+  background: var(--library-card);
+  color: var(--library-ink);
+  cursor: pointer;
+}
+
+.workshop-icon[hidden],
+.workshop-theme-sun,
+:root[data-theme="dark"] .workshop-theme-moon,
+.workshop-mobile-control,
+body:not(:has(.workshop-nav label[for="menu-control"])) #menu-control,
+body:not(:has(.workshop-nav label[for="toc-control"])) #toc-control {
   display: none;
+}
+
+:root[data-theme="dark"] .workshop-theme-sun {
+  display: inline;
+}
+
+.workshop-theme-toggle {
+  font-size: 1.3rem;
+}
+
+.workshop-icon:hover {
+  background: var(--library-hover);
+}
+
+@media screen and (max-width: $mobile-breakpoint) {
+  .workshop-mobile-control {
+    display: inline-flex;
+  }
+
+  #menu-control:focus-visible ~ main .workshop-nav label[for="menu-control"],
+  #toc-control:focus-visible ~ main .workshop-nav label[for="toc-control"] {
+    outline: 2px solid var(--library-link);
+    outline-offset: 2px;
+  }
+
+  .book-page {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .workshop-header {
+    order: -1;
+  }
+
+  .book-header {
+    margin: 0;
+  }
+
+  .book-header aside {
+    max-height: 55vh;
+    margin-block-end: 1rem;
+    overflow: auto;
+    padding: 1rem;
+    border: 1px solid var(--library-line);
+    border-radius: .55rem;
+    background: var(--library-card);
+  }
+}
+
+@media screen and (max-width: 27rem) {
+  .workshop-actions {
+    margin-inline-start: 0;
+  }
+
+  .workshop-return span {
+    display: none;
+  }
 }
