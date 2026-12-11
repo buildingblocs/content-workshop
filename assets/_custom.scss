@@ -1,0 +1,43 @@
+.workshop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  padding-block: 0.25rem;
+  margin-block-end: 1.25rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.workshop-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  color: var(--body-font-color);
+}
+
+.workshop-nav a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.workshop-nav .workshop-brand {
+  color: color-mix(in srgb, #ff9900 45%, var(--body-font-color));
+  font-weight: 700;
+}
+
+.workshop-brand img {
+  display: block;
+}
+
+.workshop-return {
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+// Use the shared header when the archive landing page supplies its own.
+.book-layout-landing .book-header:has(> .archive-nav) {
+  display: none;
+}
